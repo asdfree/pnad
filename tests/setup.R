@@ -50,7 +50,6 @@ stopifnot(
 	sum( sas_df[ , 'length' ] ) == 
 	( sas_df[ nrow( sas_df ) , 'position' ] + sas_df[ nrow( sas_df ) , 'length' ] - 1 ) 
 )
-
 this_tf <- tempfile()
 
 this_url <-
